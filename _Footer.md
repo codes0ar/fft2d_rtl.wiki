@@ -1,0 +1,1 @@
+data in test_in can be stimulus to the DUT, but neet to do 1:4 buffering. TB need to be extracted from a supper project. not yet done. while this code of DUT is synthesisable and test passed by matlab. 
